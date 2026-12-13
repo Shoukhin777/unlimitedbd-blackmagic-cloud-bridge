@@ -1,0 +1,18 @@
+# UnlimitedBD Blackmagic Cloud Bridge
+
+> Inspect the currently connected Resolve project library and reconcile supplied local/proxy media manifests without exposing library names, addresses or credentials.
+
+Created and owned by Shoukhin.
+
+- [README](README.md)
+- [Metadata](project-metadata.json)
+- [Core](core.py)
+- [CLI](tool.py)
+- [Tests](test_core.py)
+- [License](LICENSE)
+
+Inputs: Local, proxy and expected media ID/digest inventories; optional read-only Resolve project-library status.
+
+Outputs: Missing and mismatched proxy evidence and redacted library-type counts.
+
+Limits: No Blackmagic Cloud login, credentials, undocumented cloud endpoints, uploads or sync actions. Resolve library discovery does not certify cloud authentication, replication or proxy delivery. Proxy digests refer to separately expected proxy encodes, not original media digests.
